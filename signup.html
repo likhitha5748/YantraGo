@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Create Account | YatraGo</title>
+
+    <link
+        rel="stylesheet"
+        href="yatrago-design.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <nav>
+
+            <a href="yatrago-home.html">
+                Home
+            </a>
+
+            <a href="destinations.html">
+                Destinations
+            </a>
+
+            <a href="planner.html">
+                Planner
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <a
+            href="login.html"
+            class="login-button"
+        >
+            Login
+        </a>
+
+    </header>
+
+
+
+    <!-- =========================================
+         SIGNUP PAGE
+    ========================================== -->
+
+    <main class="auth-page">
+
+
+        <!-- LEFT SIDE -->
+
+        <section class="auth-intro">
+
+            <span class="eyebrow">
+                START YOUR JOURNEY
+            </span>
+
+
+            <h1>
+                Travel India
+                <em>your way.</em>
+            </h1>
+
+
+            <p>
+                Create your YatraGo account to save
+                destinations, plan trips and keep all
+                your travel ideas in one place.
+            </p>
+
+
+            <a
+                href="destinations.html"
+                class="auth-explore-link"
+            >
+                Explore destinations →
+            </a>
+
+        </section>
+
+
+
+        <!-- RIGHT SIDE -->
+
+        <section class="auth-card">
+
+
+            <div class="auth-card-heading">
+
+                <span class="section-label">
+                    CREATE ACCOUNT
+                </span>
+
+
+                <h2>
+                    Join YatraGo.
+                </h2>
+
+
+                <p>
+                    Create your account and start planning.
+                </p>
+
+            </div>
+
+
+
+            <form id="signupForm">
+
+
+                <!-- NAME -->
+
+                <div class="auth-field">
+
+                    <label for="signupName">
+                        Full name
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="signupName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- EMAIL -->
+
+                <div class="auth-field">
+
+                    <label for="signupEmail">
+                        Email address
+                    </label>
+
+
+                    <input
+                        type="email"
+                        id="signupEmail"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- PASSWORD -->
+
+                <div class="auth-field">
+
+                    <label for="signupPassword">
+                        Create password
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="signupPassword"
+                        placeholder="Minimum 6 characters"
+                        minlength="6"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="auth-field">
+
+                    <label for="confirmPassword">
+                        Confirm password
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Enter password again"
+                        minlength="6"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- TERMS -->
+
+                <div class="auth-options">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="termsCheckbox"
+                            required
+                        >
+
+                        I agree to the terms and conditions
+
+                    </label>
+
+                </div>
+
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="auth-submit-button"
+                >
+                    Create account →
+                </button>
+
+
+                <p
+                    class="auth-message"
+                    id="signupMessage"
+                ></p>
+
+
+                <p class="auth-switch">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </p>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <p>
+            Discover India. Travel your way.
+        </p>
+
+
+        <small>
+            © 2026 YatraGo
+        </small>
+
+    </footer>
+
+
+
+    <script
+        src="yatrago-main.js"
+    ></script>
+
+
+</body>
+
+</html>

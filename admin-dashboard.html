@@ -1,0 +1,497 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Admin Dashboard | YatraGo</title>
+
+    <link
+        rel="stylesheet"
+        href="yatrago-design.css"
+    >
+
+</head>
+
+
+<body class="new-admin-page">
+
+
+    <!-- =========================================
+         ADMIN SIDEBAR
+    ========================================== -->
+
+    <aside class="admin-sidebar">
+
+
+        <a
+            href="yatrago-home.html"
+            class="admin-logo"
+        >
+            Yatra<span>Go</span>
+
+            <small>
+                ADMIN
+            </small>
+        </a>
+
+
+        <nav class="admin-menu">
+
+            <a
+                href="#overview"
+                class="admin-menu-link active"
+            >
+                <span>▦</span>
+                Overview
+            </a>
+
+
+            <a
+                href="#users"
+                class="admin-menu-link"
+            >
+                <span>◉</span>
+                Users
+            </a>
+
+
+            <a
+                href="#activity"
+                class="admin-menu-link"
+            >
+                <span>♡</span>
+                Saved Places
+            </a>
+
+
+            <a
+                href="destinations.html"
+                class="admin-menu-link"
+            >
+                <span>◈</span>
+                Destinations
+            </a>
+
+        </nav>
+
+
+        <div class="admin-sidebar-bottom">
+
+            <a
+                href="yatrago-home.html"
+                class="admin-view-site"
+            >
+                ← View Website
+            </a>
+
+
+            <button
+                type="button"
+                id="adminLogoutButton"
+                class="new-admin-logout"
+            >
+                Logout →
+            </button>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =========================================
+         MAIN DASHBOARD
+    ========================================== -->
+
+    <main class="new-admin-main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="new-admin-header">
+
+            <div>
+
+                <span class="admin-page-label">
+                    ADMINISTRATION
+                </span>
+
+                <h1>
+                    Good to see you.
+                </h1>
+
+            </div>
+
+
+            <div class="admin-profile">
+
+                <div class="admin-profile-info">
+
+                    <strong>
+                        YatraGo Admin
+                    </strong>
+
+                    <span>
+                        Platform Administrator
+                    </span>
+
+                </div>
+
+
+                <div class="admin-avatar">
+                    A
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================================
+             OVERVIEW
+        ========================================== -->
+
+        <section
+            class="new-admin-overview"
+            id="overview"
+        >
+
+            <div class="admin-overview-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        OVERVIEW
+                    </span>
+
+                    <h2>
+                        Platform at a glance.
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="new-admin-stats">
+
+
+                <article class="new-admin-stat">
+
+                    <div class="stat-icon">
+                        👥
+                    </div>
+
+                    <span>
+                        TOTAL USERS
+                    </span>
+
+                    <strong id="adminUserCount">
+                        0
+                    </strong>
+
+                    <p>
+                        Registered YatraGo users
+                    </p>
+
+                </article>
+
+
+
+                <article class="new-admin-stat">
+
+                    <div class="stat-icon">
+                        🌍
+                    </div>
+
+                    <span>
+                        DESTINATIONS
+                    </span>
+
+                    <strong id="adminDestinationCount">
+                        8
+                    </strong>
+
+                    <p>
+                        Places available to explore
+                    </p>
+
+                </article>
+
+
+
+                <article class="new-admin-stat">
+
+                    <div class="stat-icon">
+                        ♡
+                    </div>
+
+                    <span>
+                        SAVED PLACES
+                    </span>
+
+                    <strong id="adminSavedPlacesCount">
+                        0
+                    </strong>
+
+                    <p>
+                        Total destination saves
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             USERS
+        ========================================== -->
+
+        <section
+            class="new-admin-section"
+            id="users"
+        >
+
+
+            <div class="new-admin-section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        USERS
+                    </span>
+
+                    <h2>
+                        Registered users.
+                    </h2>
+
+                </div>
+
+
+                <span
+                    class="admin-count-badge"
+                    id="adminUsersBadge"
+                >
+                    0 USERS
+                </span>
+
+            </div>
+
+
+
+            <div class="new-admin-table-card">
+
+                <div class="admin-table-scroll">
+
+                    <table class="new-admin-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    USER
+                                </th>
+
+                                <th>
+                                    EMAIL
+                                </th>
+
+                                <th>
+                                    SAVED PLACES
+                                </th>
+
+                                <th>
+                                    STATUS
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody
+                            id="adminUsersTable"
+                        >
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <div
+                    class="new-admin-empty"
+                    id="adminNoUsers"
+                >
+
+                    <div>
+                        👋
+                    </div>
+
+                    <h3>
+                        No users yet.
+                    </h3>
+
+                    <p>
+                        Registered users will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =========================================
+             ACTIVITY
+        ========================================== -->
+
+        <section
+            class="new-admin-section"
+            id="activity"
+        >
+
+
+            <div class="new-admin-section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        ACTIVITY
+                    </span>
+
+                    <h2>
+                        Quick management.
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="new-admin-actions">
+
+
+                <a
+                    href="destinations.html"
+                    class="new-admin-action"
+                >
+
+                    <div class="admin-action-icon">
+                        🌍
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Destinations
+                        </h3>
+
+                        <p>
+                            Explore your travel catalogue.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <a
+                    href="planner.html"
+                    class="new-admin-action"
+                >
+
+                    <div class="admin-action-icon">
+                        ✈
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Trip Planner
+                        </h3>
+
+                        <p>
+                            Test the trip recommendation system.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <a
+                    href="yatrago-home.html"
+                    class="new-admin-action"
+                >
+
+                    <div class="admin-action-icon">
+                        ↗
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Live Website
+                        </h3>
+
+                        <p>
+                            View the public YatraGo website.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        →
+                    </span>
+
+                </a>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="yatrago-main.js"></script>
+
+
+</body>
+
+</html>
+```

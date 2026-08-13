@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Destinations | YatraGo</title>
+
+    <link
+        rel="stylesheet"
+        href="yatrago-design.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <nav>
+
+            <a href="yatrago-home.html">
+                Home
+            </a>
+
+            <a
+                href="destinations.html"
+                class="active"
+            >
+                Destinations
+            </a>
+
+            <a href="planner.html">
+                Planner
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <a
+            href="login.html"
+            class="login-button"
+        >
+            Login
+        </a>
+
+    </header>
+
+
+
+    <!-- =========================================
+         DESTINATION HERO
+    ========================================== -->
+
+    <section class="destinations-page-hero">
+
+        <div class="destinations-hero-content">
+
+            <span class="eyebrow">
+                EXPLORE INDIA
+            </span>
+
+
+            <h1>
+
+                Find your
+                <br>
+
+                <em>next place.</em>
+
+            </h1>
+
+
+            <p>
+
+                From Himalayan peaks to tropical
+                beaches, discover places worth
+                putting on your map.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SEARCH + FILTERS
+    ========================================== -->
+
+    <section class="destination-explorer">
+
+
+        <div class="destination-search">
+
+            <span>
+                🔎
+            </span>
+
+
+            <input
+                type="text"
+                id="destinationSearch"
+                placeholder="Search destinations..."
+            >
+
+        </div>
+
+
+
+        <div class="destination-filters">
+
+            <button
+                class="destination-filter active"
+                data-filter="all"
+            >
+                All
+            </button>
+
+
+            <button
+                class="destination-filter"
+                data-filter="nature"
+            >
+                🌿 Nature
+            </button>
+
+
+            <button
+                class="destination-filter"
+                data-filter="beach"
+            >
+                🌊 Beach
+            </button>
+
+
+            <button
+                class="destination-filter"
+                data-filter="mountain"
+            >
+                ⛰ Mountains
+            </button>
+
+
+            <button
+                class="destination-filter"
+                data-filter="heritage"
+            >
+                🏛 Heritage
+            </button>
+
+
+            <button
+                class="destination-filter"
+                data-filter="spiritual"
+            >
+                ✨ Spiritual
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         DESTINATION GRID
+    ========================================== -->
+
+    <main class="destinations-page-main">
+
+
+        <div class="destination-grid-heading">
+
+            <div>
+
+                <span class="section-label">
+                    PLACES TO GO
+                </span>
+
+
+                <h2>
+                    Across India.
+                </h2>
+
+            </div>
+
+
+            <p id="destinationCount">
+                8 destinations
+            </p>
+
+        </div>
+
+
+
+        <div
+            class="destination-catalog-grid"
+            id="destinationCatalog"
+        ></div>
+
+
+        <div
+            class="no-destinations"
+            id="noDestinations"
+        >
+
+            <h3>
+                No destinations found.
+            </h3>
+
+
+            <p>
+                Try another search or category.
+            </p>
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         PLANNER CTA
+    ========================================== -->
+
+    <section class="destinations-planner-cta">
+
+        <div>
+
+            <span class="eyebrow">
+                NOT SURE WHERE TO GO?
+            </span>
+
+
+            <h2>
+
+                Tell us your
+                <em>budget.</em>
+
+            </h2>
+
+
+            <p>
+
+                We'll find destinations that
+                fit your trip.
+
+            </p>
+
+        </div>
+
+
+        <a
+            href="planner.html"
+            class="primary-button"
+        >
+            Open Trip Planner →
+        </a>
+
+    </section>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <p>
+            Discover India.
+            Travel within your budget.
+        </p>
+
+
+        <small>
+            © 2026 YatraGo
+        </small>
+
+    </footer>
+
+
+
+    <script
+        src="yatrago-main.js"
+    ></script>
+
+
+</body>
+
+</html>

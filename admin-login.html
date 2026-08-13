@@ -1,0 +1,219 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Admin Login | YatraGo</title>
+
+    <link
+        rel="stylesheet"
+        href="yatrago-design.css"
+    >
+
+</head>
+
+
+<body class="admin-login-page">
+
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <nav>
+
+            <a href="yatrago-home.html">
+                Home
+            </a>
+
+            <a href="destinations.html">
+                Destinations
+            </a>
+
+            <a href="planner.html">
+                Planner
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <a
+            href="login.html"
+            class="login-button"
+        >
+            User Login
+        </a>
+
+    </header>
+
+
+
+    <!-- ADMIN LOGIN -->
+
+    <main class="admin-auth-layout">
+
+
+        <!-- LEFT SIDE -->
+
+        <section class="admin-auth-content">
+
+            <span class="eyebrow">
+                YATRAGO ADMIN
+            </span>
+
+
+            <h1>
+                Manage your
+                <br>
+
+                travel
+                <em>platform.</em>
+            </h1>
+
+
+            <p>
+                Sign in to access the YatraGo
+                administration dashboard and manage
+                your platform.
+            </p>
+
+
+            <div class="admin-auth-features">
+
+                <div>
+                    <span>01</span>
+                    Manage destinations
+                </div>
+
+                <div>
+                    <span>02</span>
+                    View user information
+                </div>
+
+                <div>
+                    <span>03</span>
+                    Manage trip data
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- LOGIN CARD -->
+
+        <section class="admin-auth-card">
+
+            <div class="admin-auth-heading">
+
+                <span class="section-label">
+                    ADMIN ACCESS
+                </span>
+
+
+                <h2>
+                    Admin login.
+                </h2>
+
+
+                <p>
+                    Enter your administrator credentials.
+                </p>
+
+            </div>
+
+
+            <form id="adminLoginForm">
+
+
+                <div class="auth-field">
+
+                    <label for="adminEmail">
+                        ADMIN EMAIL
+                    </label>
+
+
+                    <input
+                        type="email"
+                        id="adminEmail"
+                        placeholder="admin@yatrago.com"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="auth-field">
+
+                    <label for="adminPassword">
+                        PASSWORD
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        placeholder="Enter admin password"
+                        required
+                    >
+
+                </div>
+
+
+
+                <button
+                    type="submit"
+                    class="admin-auth-submit"
+                >
+                    Access Dashboard →
+                </button>
+
+
+                <p
+                    class="auth-message"
+                    id="adminLoginMessage"
+                ></p>
+
+
+            </form>
+
+
+            <p class="admin-login-note">
+                Administrator access only.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+
+    <script
+        src="yatrago-main.js"
+    ></script>
+
+
+</body>
+
+</html>
+```

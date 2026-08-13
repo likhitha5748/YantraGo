@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Trip Planner | YatraGo</title>
+
+    <link
+        rel="stylesheet"
+        href="yatrago-design.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <nav>
+
+            <a href="yatrago-home.html">
+                Home
+            </a>
+
+            <a href="destinations.html">
+                Destinations
+            </a>
+
+            <a
+                href="planner.html"
+                class="active"
+            >
+                Planner
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <a
+            href="login.html"
+            class="login-button"
+        >
+            Login
+        </a>
+
+    </header>
+
+
+
+    <!-- =========================================
+         PLANNER HERO
+    ========================================== -->
+
+    <section class="planner-page-hero">
+
+        <div class="planner-hero-content">
+
+            <span class="eyebrow">
+                SMART TRAVEL PLANNER
+            </span>
+
+
+            <h1>
+                Where can you go
+                <br>
+                <em>with your budget?</em>
+            </h1>
+
+
+            <p>
+                Tell us how much you want to spend,
+                how long you want to travel and what
+                kind of experience you want.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         PLANNER
+    ========================================== -->
+
+    <main class="planner-page-main">
+
+
+        <section class="planner-box">
+
+
+            <div class="planner-heading">
+
+                <span class="section-label">
+                    PLAN YOUR JOURNEY
+                </span>
+
+
+                <h2>
+                    Let's find your
+                    <em>perfect trip.</em>
+                </h2>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 FORM
+            ====================================== -->
+
+            <form id="tripPlannerForm">
+
+
+                <!-- BUDGET -->
+
+                <div class="planner-field">
+
+                    <label for="tripBudget">
+                        Your total budget
+                    </label>
+
+
+                    <div class="budget-input">
+
+                        <span>
+                            ₹
+                        </span>
+
+
+                        <input
+                            type="number"
+                            id="tripBudget"
+                            placeholder="For example: 15000"
+                            min="1000"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DAYS -->
+
+                <div class="planner-field">
+
+                    <label for="tripDays">
+                        Number of days
+                    </label>
+
+
+                    <select
+                        id="tripDays"
+                        required
+                    >
+
+                        <option value="">
+                            Select days
+                        </option>
+
+                        <option value="2">
+                            2 Days
+                        </option>
+
+                        <option value="3">
+                            3 Days
+                        </option>
+
+                        <option value="4">
+                            4 Days
+                        </option>
+
+                        <option value="5">
+                            5 Days
+                        </option>
+
+                        <option value="7">
+                            7 Days
+                        </option>
+
+                        <option value="10">
+                            10+ Days
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- TRAVELLERS -->
+
+                <div class="planner-field">
+
+                    <label for="tripTravellers">
+                        Number of travellers
+                    </label>
+
+
+                    <select
+                        id="tripTravellers"
+                        required
+                    >
+
+                        <option value="">
+                            Select travellers
+                        </option>
+
+                        <option value="1">
+                            Solo traveller
+                        </option>
+
+                        <option value="2">
+                            2 Travellers
+                        </option>
+
+                        <option value="3">
+                            3 Travellers
+                        </option>
+
+                        <option value="4">
+                            4 Travellers
+                        </option>
+
+                        <option value="5">
+                            5+ Travellers
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- TRAVEL STYLE -->
+
+                <div class="planner-field">
+
+                    <label>
+                        What kind of trip do you want?
+                    </label>
+
+
+                    <div class="travel-style-options">
+
+
+                        <label class="travel-style-card">
+
+                            <input
+                                type="radio"
+                                name="travelStyle"
+                                value="nature"
+                                required
+                            >
+
+                            <span>
+                                🌿
+                            </span>
+
+                            Nature
+
+                        </label>
+
+
+
+                        <label class="travel-style-card">
+
+                            <input
+                                type="radio"
+                                name="travelStyle"
+                                value="beach"
+                            >
+
+                            <span>
+                                🌊
+                            </span>
+
+                            Beach
+
+                        </label>
+
+
+
+                        <label class="travel-style-card">
+
+                            <input
+                                type="radio"
+                                name="travelStyle"
+                                value="mountain"
+                            >
+
+                            <span>
+                                ⛰
+                            </span>
+
+                            Mountains
+
+                        </label>
+
+
+
+                        <label class="travel-style-card">
+
+                            <input
+                                type="radio"
+                                name="travelStyle"
+                                value="heritage"
+                            >
+
+                            <span>
+                                🏛
+                            </span>
+
+                            Heritage
+
+                        </label>
+
+
+
+                        <label class="travel-style-card">
+
+                            <input
+                                type="radio"
+                                name="travelStyle"
+                                value="spiritual"
+                            >
+
+                            <span>
+                                ✨
+                            </span>
+
+                            Spiritual
+
+                        </label>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- BUTTON -->
+
+                <button
+                    type="submit"
+                    class="planner-submit-button"
+                >
+                    Find my perfect trip →
+                </button>
+
+
+            </form>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             RESULTS
+        ====================================== -->
+
+        <section
+            class="planner-results-section"
+            id="plannerResultsSection"
+        >
+
+
+            <div class="planner-results-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        YOUR MATCHES
+                    </span>
+
+
+                    <h2>
+                        Places you can
+                        <em>explore.</em>
+                    </h2>
+
+                </div>
+
+
+                <p id="plannerResultInfo">
+                    Enter your trip details to
+                    discover destinations.
+                </p>
+
+            </div>
+
+
+
+            <div
+                class="planner-results-grid"
+                id="plannerResults"
+            ></div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <p>
+            Discover India.
+            Travel within your budget.
+        </p>
+
+
+        <small>
+            © 2026 YatraGo. All rights reserved.
+        </small>
+
+    </footer>
+
+
+
+    <script
+        src="yatrago-main.js"
+    ></script>
+
+
+</body>
+
+</html>

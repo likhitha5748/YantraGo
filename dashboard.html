@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Dashboard | YatraGo</title>
+
+    <link
+        rel="stylesheet"
+        href="yatrago-design.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <nav>
+
+            <a href="yatrago-home.html">
+                Home
+            </a>
+
+            <a href="destinations.html">
+                Destinations
+            </a>
+
+            <a href="planner.html">
+                Planner
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <button
+            class="login-button"
+            id="logoutButton"
+            type="button"
+        >
+            Logout
+        </button>
+
+    </header>
+
+
+
+    <!-- =========================================
+         DASHBOARD HERO
+    ========================================== -->
+
+    <section class="dashboard-hero">
+
+        <div>
+
+            <span class="eyebrow">
+                YOUR TRAVEL SPACE
+            </span>
+
+
+            <h1>
+                Hello,
+                <em id="dashboardUserName">
+                    Traveller
+                </em>
+            </h1>
+
+
+            <p>
+                Your favourite places and travel
+                plans, all in one place.
+            </p>
+
+        </div>
+
+
+        <a
+            href="planner.html"
+            class="primary-button"
+        >
+            Plan a trip →
+        </a>
+
+    </section>
+
+
+
+    <!-- =========================================
+         DASHBOARD STATS
+    ========================================== -->
+
+    <main class="dashboard-main">
+
+
+        <section class="dashboard-stats">
+
+
+            <div class="dashboard-stat-card">
+
+                <span>
+                    SAVED PLACES
+                </span>
+
+                <strong id="savedPlacesCount">
+                    0
+                </strong>
+
+            </div>
+
+
+
+            <div class="dashboard-stat-card">
+
+                <span>
+                    DESTINATIONS
+                </span>
+
+                <strong>
+                    8
+                </strong>
+
+            </div>
+
+
+
+            <div class="dashboard-stat-card">
+
+                <span>
+                    STATUS
+                </span>
+
+                <strong>
+                    Ready to explore
+                </strong>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             SAVED DESTINATIONS
+        ====================================== -->
+
+        <section class="dashboard-section">
+
+
+            <div class="dashboard-section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        YOUR COLLECTION
+                    </span>
+
+
+                    <h2>
+                        Saved
+                        <em>destinations.</em>
+                    </h2>
+
+                </div>
+
+
+                <a
+                    href="destinations.html"
+                    class="dashboard-view-all"
+                >
+                    Explore more →
+                </a>
+
+            </div>
+
+
+
+            <div
+                class="dashboard-destinations-grid"
+                id="dashboardSavedDestinations"
+            ></div>
+
+
+
+            <div
+                class="dashboard-empty"
+                id="dashboardEmpty"
+            >
+
+                <h3>
+                    No saved destinations yet.
+                </h3>
+
+
+                <p>
+                    Explore India and save places
+                    you want to visit.
+                </p>
+
+
+                <a
+                    href="destinations.html"
+                    class="primary-button"
+                >
+                    Explore destinations →
+                </a>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             QUICK ACTIONS
+        ====================================== -->
+
+        <section class="dashboard-section">
+
+
+            <div class="dashboard-section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        QUICK ACTIONS
+                    </span>
+
+
+                    <h2>
+                        Continue
+                        <em>exploring.</em>
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="dashboard-actions">
+
+
+                <a
+                    href="destinations.html"
+                    class="dashboard-action-card"
+                >
+
+                    <span>
+                        🌍
+                    </span>
+
+                    <h3>
+                        Explore destinations
+                    </h3>
+
+                    <p>
+                        Discover places across India.
+                    </p>
+
+                </a>
+
+
+
+                <a
+                    href="planner.html"
+                    class="dashboard-action-card"
+                >
+
+                    <span>
+                        ✈️
+                    </span>
+
+                    <h3>
+                        Plan your trip
+                    </h3>
+
+                    <p>
+                        Find destinations within your budget.
+                    </p>
+
+                </a>
+
+
+
+                <a
+                    href="about.html"
+                    class="dashboard-action-card"
+                >
+
+                    <span>
+                        ✨
+                    </span>
+
+                    <h3>
+                        About YatraGo
+                    </h3>
+
+                    <p>
+                        Learn more about our travel idea.
+                    </p>
+
+                </a>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            Yatra<span>Go</span>
+        </div>
+
+
+        <p>
+            Discover India. Travel your way.
+        </p>
+
+
+        <small>
+            © 2026 YatraGo
+        </small>
+
+    </footer>
+
+
+
+    <script
+        src="yatrago-main.js"
+    ></script>
+
+
+</body>
+
+</html>
